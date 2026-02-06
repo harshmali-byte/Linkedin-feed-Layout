@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f5f5f5"/>
+  <rect x="170" y="90" width="860" height="520" rx="18" fill="#ffffff"/>
+  <text x="600" y="190" font-size="34" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#616161">
+    Here's your confirmation for order
+  </text>
+  <text x="600" y="245" font-size="34" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#616161">
+    number 3993835059. Review your
+  </text>
+  <text x="600" y="300" font-size="34" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#616161">
+    receipt and get started using your
+  </text>
+  <text x="600" y="355" font-size="34" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#616161">
+    products.
+  </text>
+  <rect x="370" y="430" width="460" height="110" rx="12" fill="#e0e0e0"/>
+  <text x="600" y="495" font-size="32" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#424242">
+    Access All Products ’
+  </text>
+</svg>
+

@@ -9,7 +9,7 @@ type Props = {
 
 export default function ThreeColumnLayout({ left, center, right }: Props) {
   return (
-    <Container maxWidth="lg" sx={{ mt: 4 }}>
+    <Container maxWidth="lg" sx={{ py: 2 }}>
       <Grid container spacing={2}>
         <Grid
           size={{ xs: 12, md: 3 }}

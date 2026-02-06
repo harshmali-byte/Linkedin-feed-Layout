@@ -1,8 +1,12 @@
-'use client'
+import type { Metadata } from 'next'
 
-import { ThemeProvider, CssBaseline, createTheme } from '@mui/material'
+import './globals.css'
+import Providers from './providers'
 
-const theme = createTheme()
+export const metadata: Metadata = {
+  title: 'LinkedIn Feed',
+  description: 'LinkedIn-style feed layout built with Next.js + MUI.',
+}
 
 export default function RootLayout({
   children,
@@ -11,11 +15,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
-        <ThemeProvider theme={theme}>
-          <CssBaseline />
-          {children}
-        </ThemeProvider>
+      <body className="min-h-screen">
+        <Providers>{children}</Providers>
       </body>
     </html>
   )
